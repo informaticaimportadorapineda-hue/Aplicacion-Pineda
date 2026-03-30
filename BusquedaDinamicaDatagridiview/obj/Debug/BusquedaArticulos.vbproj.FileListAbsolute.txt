@@ -1,0 +1,307 @@
+C:\Users\RRHH\Desktop\BusquedaDinamicaDatagridiview\BusquedaDinamicaDatagridiview\BusquedaDinamicaDatagridiview\bin\Debug\BusquedaDinamicaDatagridiview.exe.config
+C:\Users\RRHH\Desktop\BusquedaDinamicaDatagridiview\BusquedaDinamicaDatagridiview\BusquedaDinamicaDatagridiview\bin\Debug\BusquedaDinamicaDatagridiview.exe
+C:\Users\RRHH\Desktop\BusquedaDinamicaDatagridiview\BusquedaDinamicaDatagridiview\BusquedaDinamicaDatagridiview\bin\Debug\BusquedaDinamicaDatagridiview.pdb
+C:\Users\RRHH\Desktop\BusquedaDinamicaDatagridiview\BusquedaDinamicaDatagridiview\BusquedaDinamicaDatagridiview\bin\Debug\BusquedaDinamicaDatagridiview.xml
+C:\Users\RRHH\Desktop\BusquedaDinamicaDatagridiview\BusquedaDinamicaDatagridiview\BusquedaDinamicaDatagridiview\obj\Debug\BusquedaDinamicaDatagridiview.Form1.resources
+C:\Users\RRHH\Desktop\BusquedaDinamicaDatagridiview\BusquedaDinamicaDatagridiview\BusquedaDinamicaDatagridiview\obj\Debug\BusquedaDinamicaDatagridiview.Resources.resources
+C:\Users\RRHH\Desktop\BusquedaDinamicaDatagridiview\BusquedaDinamicaDatagridiview\BusquedaDinamicaDatagridiview\obj\Debug\BusquedaArticulos.vbproj.GenerateResource.Cache
+C:\Users\RRHH\Desktop\BusquedaDinamicaDatagridiview\BusquedaDinamicaDatagridiview\BusquedaDinamicaDatagridiview\obj\Debug\BusquedaDinamicaDatagridiview.exe
+C:\Users\RRHH\Desktop\BusquedaDinamicaDatagridiview\BusquedaDinamicaDatagridiview\BusquedaDinamicaDatagridiview\obj\Debug\BusquedaDinamicaDatagridiview.xml
+C:\Users\RRHH\Desktop\BusquedaDinamicaDatagridiview\BusquedaDinamicaDatagridiview\BusquedaDinamicaDatagridiview\obj\Debug\BusquedaDinamicaDatagridiview.pdb
+C:\Users\RRHH\Desktop\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\BusquedaArticulos.vbproj.GenerateResource.Cache
+C:\Users\RRHH\Desktop\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\ArticulosVentas.exe.config
+C:\Users\RRHH\Desktop\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\ArticulosVentas.exe.manifest
+C:\Users\RRHH\Desktop\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\ArticulosVentas.application
+C:\Users\RRHH\Desktop\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\ArticulosVentas.exe
+C:\Users\RRHH\Desktop\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\ArticulosVentas.pdb
+C:\Users\RRHH\Desktop\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\ArticulosVentas.xml
+C:\Users\RRHH\Desktop\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\ArticulosVentas.Form1.resources
+C:\Users\RRHH\Desktop\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\ArticulosVentas.Resources.resources
+C:\Users\RRHH\Desktop\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\ArticulosVentas.exe.manifest
+C:\Users\RRHH\Desktop\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\ArticulosVentas.application
+C:\Users\RRHH\Desktop\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\ArticulosVentas.exe
+C:\Users\RRHH\Desktop\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\ArticulosVentas.xml
+C:\Users\RRHH\Desktop\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\ArticulosVentas.pdb
+\\10.10.0.2\Documentos Desconectados\ENCARGADOIT\Escritorio\Escritorio\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\ArticulosVentas.exe.config
+\\10.10.0.2\Documentos Desconectados\ENCARGADOIT\Escritorio\Escritorio\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\ArticulosVentas.exe.manifest
+\\10.10.0.2\Documentos Desconectados\ENCARGADOIT\Escritorio\Escritorio\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\ArticulosVentas.application
+\\10.10.0.2\Documentos Desconectados\ENCARGADOIT\Escritorio\Escritorio\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\ArticulosVentas.exe
+\\10.10.0.2\Documentos Desconectados\ENCARGADOIT\Escritorio\Escritorio\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\ArticulosVentas.pdb
+\\10.10.0.2\Documentos Desconectados\ENCARGADOIT\Escritorio\Escritorio\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\ArticulosVentas.xml
+\\10.10.0.2\Documentos Desconectados\ENCARGADOIT\Escritorio\Escritorio\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\BusquedaArticulos.vbprojAssemblyReference.cache
+\\10.10.0.2\Documentos Desconectados\ENCARGADOIT\Escritorio\Escritorio\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\ArticulosVentas.Form1.resources
+\\10.10.0.2\Documentos Desconectados\ENCARGADOIT\Escritorio\Escritorio\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\ArticulosVentas.Resources.resources
+\\10.10.0.2\Documentos Desconectados\ENCARGADOIT\Escritorio\Escritorio\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\BusquedaArticulos.vbproj.GenerateResource.cache
+\\10.10.0.2\Documentos Desconectados\ENCARGADOIT\Escritorio\Escritorio\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\BusquedaArticulos.vbproj.CoreCompileInputs.cache
+\\10.10.0.2\Documentos Desconectados\ENCARGADOIT\Escritorio\Escritorio\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\ArticulosVentas.exe.manifest
+\\10.10.0.2\Documentos Desconectados\ENCARGADOIT\Escritorio\Escritorio\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\ArticulosVentas.application
+\\10.10.0.2\Documentos Desconectados\ENCARGADOIT\Escritorio\Escritorio\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\ArticulosVentas.exe
+\\10.10.0.2\Documentos Desconectados\ENCARGADOIT\Escritorio\Escritorio\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\ArticulosVentas.xml
+\\10.10.0.2\Documentos Desconectados\ENCARGADOIT\Escritorio\Escritorio\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\ArticulosVentas.pdb
+\\10.10.0.2\Documentos Desconectados\ENCARGADOIT\Escritorio\Escritorio\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\ArticulosVentas.Movimientos_de_Articulo.resources
+\\10.10.0.2\Documentos Desconectados\ENCARGADOIT\Escritorio\Escritorio\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\ArticulosVentas.Inicio.resources
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\BusquedaArticulos.vbprojAssemblyReference.cache
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\ArticulosVentas.Etiquetado.resources
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\ArticulosVentas.Inicio.resources
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\ArticulosVentas.Movimientos_de_Articulo.resources
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\ArticulosVentas.Resources.resources
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\BusquedaArticulos.vbproj.GenerateResource.cache
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\BusquedaArticulos.vbproj.CoreCompileInputs.cache
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\ArticulosVentas.exe
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\ArticulosVentas.xml
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\ArticulosVentas.pdb
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\ArticulosVentas.Articulos.resources
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\ArticulosVentas.exe.manifest
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\ArticulosVentas.exe.config
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\ArticulosVentas.exe.manifest
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\ArticulosVentas.application
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\ArticulosVentas.exe
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\ArticulosVentas.pdb
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\ArticulosVentas.xml
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\Microsoft.ReportViewer.Common.dll
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\Microsoft.ReportViewer.WebForms.dll
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\Microsoft.ReportViewer.WebForms.xml
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\Microsoft.ReportViewer.WinForms.xml
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\ArticulosVentas.application
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\BusquedaArticulos.vbproj.CopyComplete
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos - Respaldo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\ArticulosVentas.exe.config
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos - Respaldo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\ArticulosVentas.exe.manifest
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos - Respaldo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\ArticulosVentas.application
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos - Respaldo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\ArticulosVentas.exe
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos - Respaldo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\ArticulosVentas.pdb
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos - Respaldo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\ArticulosVentas.xml
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos - Respaldo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\Microsoft.ReportViewer.Common.dll
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos - Respaldo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\Microsoft.ReportViewer.WebForms.dll
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos - Respaldo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos - Respaldo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\Microsoft.ReportViewer.WebForms.xml
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos - Respaldo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\Microsoft.ReportViewer.WinForms.xml
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos - Respaldo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\BusquedaArticulos.vbprojAssemblyReference.cache
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos - Respaldo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\ArticulosVentas.Etiquetado.resources
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos - Respaldo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\ArticulosVentas.Articulos.resources
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos - Respaldo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\ArticulosVentas.Inicio.resources
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos - Respaldo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\ArticulosVentas.Movimientos_de_Articulo.resources
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos - Respaldo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\ArticulosVentas.Resources.resources
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos - Respaldo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\BusquedaArticulos.vbproj.GenerateResource.cache
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos - Respaldo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\BusquedaArticulos.vbproj.CoreCompileInputs.cache
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos - Respaldo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\ArticulosVentas.exe.manifest
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos - Respaldo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\ArticulosVentas.application
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos - Respaldo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\BusquedaArticulos.vbproj.CopyComplete
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos - Respaldo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\ArticulosVentas.exe
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos - Respaldo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\ArticulosVentas.xml
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos - Respaldo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\ArticulosVentas.pdb
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos - Respaldo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos - Respaldo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\CrystalDecisions.ReportSource.dll
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos - Respaldo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\CrystalDecisions.Shared.dll
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos - Respaldo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\CrystalDecisions.Windows.Forms.dll
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos - Respaldo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\FlashControlV71.dll
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos - Respaldo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos - Respaldo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\ShockwaveFlashObjects.dll
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos - Respaldo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\stdole.dll
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos - Respaldo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\ArticulosVentas.Pedidos.resources
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos - Respaldo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\ArticulosVentas.PedidosAnulados.resources
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos - Respaldo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\CrystalDecisions.CrystalReports.Design.dll
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos - Respaldo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\CrystalDecisions.Data.AdoDotNetInterop.dll
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos - Respaldo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\CrystalDecisions.VSDesigner.dll
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos - Respaldo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\CrystalDecisions.Web.dll
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos - Respaldo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\Microsoft.VisualStudio.Shell.Interop.dll
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos - Respaldo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\Microsoft.VisualStudio.OLE.Interop.dll
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos - Respaldo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\Microsoft.VisualStudio.TemplateWizardInterface.dll
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos - Respaldo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\EnvDTE.dll
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos - Respaldo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\VSLangProj.dll
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos - Respaldo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\VsWebSite.Interop.dll
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos - Respaldo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\EnvDTE80.dll
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos - Respaldo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\Microsoft.VisualStudio.Shell.Interop.8.0.dll
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos - Respaldo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\Microsoft.VisualStudio.ProjectAggregator.dll
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos - Respaldo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\Microsoft.VisualStudio.TextManager.Interop.dll
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos - Respaldo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\Microsoft.VisualStudio.VSHelp.dll
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos - Respaldo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\Microsoft.VisualStudio.TextManager.Interop.8.0.dll
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos - Respaldo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\Microsoft.MSXML.dll
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos - Respaldo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\Microsoft.VisualStudio.TemplateWizardInterface.xml
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\CrystalDecisions.CrystalReports.Design.dll
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\CrystalDecisions.Data.AdoDotNetInterop.dll
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\CrystalDecisions.ReportSource.dll
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\CrystalDecisions.Shared.dll
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\CrystalDecisions.VSDesigner.dll
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\CrystalDecisions.Web.dll
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\CrystalDecisions.Windows.Forms.dll
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\FlashControlV71.dll
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\Microsoft.VisualStudio.Shell.Interop.dll
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\Microsoft.VisualStudio.OLE.Interop.dll
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\Microsoft.VisualStudio.TemplateWizardInterface.dll
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\EnvDTE.dll
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\VSLangProj.dll
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\VsWebSite.Interop.dll
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\EnvDTE80.dll
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\ShockwaveFlashObjects.dll
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\Microsoft.VisualStudio.Shell.Interop.8.0.dll
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\Microsoft.VisualStudio.ProjectAggregator.dll
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\Microsoft.VisualStudio.TextManager.Interop.dll
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\Microsoft.VisualStudio.VSHelp.dll
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\stdole.dll
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\Microsoft.VisualStudio.TextManager.Interop.8.0.dll
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\Microsoft.MSXML.dll
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\Microsoft.VisualStudio.TemplateWizardInterface.xml
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\ArticulosVentas.Pedidos.resources
+G:\RESPALDO PC EMPRESA\documentos\Visual Studio 2013\Projects\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\ArticulosVentas.PedidosAnulados.resources
+\\10.10.0.2\Documentos Desconectados\ENCARGADOIT\Escritorio\Ejecutable Nuevo Busqueda de Articulos 2019\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\ArticulosVentas.exe.config
+\\10.10.0.2\Documentos Desconectados\ENCARGADOIT\Escritorio\Ejecutable Nuevo Busqueda de Articulos 2019\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\ArticulosVentas.exe
+\\10.10.0.2\Documentos Desconectados\ENCARGADOIT\Escritorio\Ejecutable Nuevo Busqueda de Articulos 2019\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\ArticulosVentas.pdb
+\\10.10.0.2\Documentos Desconectados\ENCARGADOIT\Escritorio\Ejecutable Nuevo Busqueda de Articulos 2019\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\ArticulosVentas.xml
+\\10.10.0.2\Documentos Desconectados\ENCARGADOIT\Escritorio\Ejecutable Nuevo Busqueda de Articulos 2019\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\CrystalDecisions.CrystalReports.Design.dll
+\\10.10.0.2\Documentos Desconectados\ENCARGADOIT\Escritorio\Ejecutable Nuevo Busqueda de Articulos 2019\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+\\10.10.0.2\Documentos Desconectados\ENCARGADOIT\Escritorio\Ejecutable Nuevo Busqueda de Articulos 2019\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\CrystalDecisions.Data.AdoDotNetInterop.dll
+\\10.10.0.2\Documentos Desconectados\ENCARGADOIT\Escritorio\Ejecutable Nuevo Busqueda de Articulos 2019\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\CrystalDecisions.ReportSource.dll
+\\10.10.0.2\Documentos Desconectados\ENCARGADOIT\Escritorio\Ejecutable Nuevo Busqueda de Articulos 2019\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\CrystalDecisions.Shared.dll
+\\10.10.0.2\Documentos Desconectados\ENCARGADOIT\Escritorio\Ejecutable Nuevo Busqueda de Articulos 2019\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\CrystalDecisions.VSDesigner.dll
+\\10.10.0.2\Documentos Desconectados\ENCARGADOIT\Escritorio\Ejecutable Nuevo Busqueda de Articulos 2019\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\CrystalDecisions.Web.dll
+\\10.10.0.2\Documentos Desconectados\ENCARGADOIT\Escritorio\Ejecutable Nuevo Busqueda de Articulos 2019\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\CrystalDecisions.Windows.Forms.dll
+\\10.10.0.2\Documentos Desconectados\ENCARGADOIT\Escritorio\Ejecutable Nuevo Busqueda de Articulos 2019\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\FlashControlV71.dll
+\\10.10.0.2\Documentos Desconectados\ENCARGADOIT\Escritorio\Ejecutable Nuevo Busqueda de Articulos 2019\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\Microsoft.ReportViewer.Common.dll
+\\10.10.0.2\Documentos Desconectados\ENCARGADOIT\Escritorio\Ejecutable Nuevo Busqueda de Articulos 2019\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\Microsoft.ReportViewer.WebForms.dll
+\\10.10.0.2\Documentos Desconectados\ENCARGADOIT\Escritorio\Ejecutable Nuevo Busqueda de Articulos 2019\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+\\10.10.0.2\Documentos Desconectados\ENCARGADOIT\Escritorio\Ejecutable Nuevo Busqueda de Articulos 2019\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+\\10.10.0.2\Documentos Desconectados\ENCARGADOIT\Escritorio\Ejecutable Nuevo Busqueda de Articulos 2019\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\Microsoft.VisualStudio.Shell.Interop.dll
+\\10.10.0.2\Documentos Desconectados\ENCARGADOIT\Escritorio\Ejecutable Nuevo Busqueda de Articulos 2019\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\Microsoft.VisualStudio.OLE.Interop.dll
+\\10.10.0.2\Documentos Desconectados\ENCARGADOIT\Escritorio\Ejecutable Nuevo Busqueda de Articulos 2019\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\Microsoft.VisualStudio.TemplateWizardInterface.dll
+\\10.10.0.2\Documentos Desconectados\ENCARGADOIT\Escritorio\Ejecutable Nuevo Busqueda de Articulos 2019\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\EnvDTE.dll
+\\10.10.0.2\Documentos Desconectados\ENCARGADOIT\Escritorio\Ejecutable Nuevo Busqueda de Articulos 2019\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\VSLangProj.dll
+\\10.10.0.2\Documentos Desconectados\ENCARGADOIT\Escritorio\Ejecutable Nuevo Busqueda de Articulos 2019\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\VsWebSite.Interop.dll
+\\10.10.0.2\Documentos Desconectados\ENCARGADOIT\Escritorio\Ejecutable Nuevo Busqueda de Articulos 2019\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\EnvDTE80.dll
+\\10.10.0.2\Documentos Desconectados\ENCARGADOIT\Escritorio\Ejecutable Nuevo Busqueda de Articulos 2019\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\ShockwaveFlashObjects.dll
+\\10.10.0.2\Documentos Desconectados\ENCARGADOIT\Escritorio\Ejecutable Nuevo Busqueda de Articulos 2019\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\Microsoft.VisualStudio.Shell.Interop.8.0.dll
+\\10.10.0.2\Documentos Desconectados\ENCARGADOIT\Escritorio\Ejecutable Nuevo Busqueda de Articulos 2019\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\Microsoft.VisualStudio.ProjectAggregator.dll
+\\10.10.0.2\Documentos Desconectados\ENCARGADOIT\Escritorio\Ejecutable Nuevo Busqueda de Articulos 2019\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\Microsoft.VisualStudio.TextManager.Interop.dll
+\\10.10.0.2\Documentos Desconectados\ENCARGADOIT\Escritorio\Ejecutable Nuevo Busqueda de Articulos 2019\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\Microsoft.VisualStudio.VSHelp.dll
+\\10.10.0.2\Documentos Desconectados\ENCARGADOIT\Escritorio\Ejecutable Nuevo Busqueda de Articulos 2019\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\stdole.dll
+\\10.10.0.2\Documentos Desconectados\ENCARGADOIT\Escritorio\Ejecutable Nuevo Busqueda de Articulos 2019\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\Microsoft.VisualStudio.TextManager.Interop.8.0.dll
+\\10.10.0.2\Documentos Desconectados\ENCARGADOIT\Escritorio\Ejecutable Nuevo Busqueda de Articulos 2019\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\Microsoft.MSXML.dll
+\\10.10.0.2\Documentos Desconectados\ENCARGADOIT\Escritorio\Ejecutable Nuevo Busqueda de Articulos 2019\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\Microsoft.ReportViewer.WebForms.xml
+\\10.10.0.2\Documentos Desconectados\ENCARGADOIT\Escritorio\Ejecutable Nuevo Busqueda de Articulos 2019\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\Microsoft.ReportViewer.WinForms.xml
+\\10.10.0.2\Documentos Desconectados\ENCARGADOIT\Escritorio\Ejecutable Nuevo Busqueda de Articulos 2019\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\Microsoft.VisualStudio.TemplateWizardInterface.xml
+\\10.10.0.2\Documentos Desconectados\ENCARGADOIT\Escritorio\Ejecutable Nuevo Busqueda de Articulos 2019\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\ArticulosVentas.Etiquetado.resources
+\\10.10.0.2\Documentos Desconectados\ENCARGADOIT\Escritorio\Ejecutable Nuevo Busqueda de Articulos 2019\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\ArticulosVentas.Articulos.resources
+\\10.10.0.2\Documentos Desconectados\ENCARGADOIT\Escritorio\Ejecutable Nuevo Busqueda de Articulos 2019\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\ArticulosVentas.Inicio.resources
+\\10.10.0.2\Documentos Desconectados\ENCARGADOIT\Escritorio\Ejecutable Nuevo Busqueda de Articulos 2019\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\ArticulosVentas.Movimientos_de_Articulo.resources
+\\10.10.0.2\Documentos Desconectados\ENCARGADOIT\Escritorio\Ejecutable Nuevo Busqueda de Articulos 2019\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\ArticulosVentas.Resources.resources
+\\10.10.0.2\Documentos Desconectados\ENCARGADOIT\Escritorio\Ejecutable Nuevo Busqueda de Articulos 2019\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\ArticulosVentas.Pedidos.resources
+\\10.10.0.2\Documentos Desconectados\ENCARGADOIT\Escritorio\Ejecutable Nuevo Busqueda de Articulos 2019\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\ArticulosVentas.PedidosAnulados.resources
+\\10.10.0.2\Documentos Desconectados\ENCARGADOIT\Escritorio\Ejecutable Nuevo Busqueda de Articulos 2019\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\BusquedaArticulos.vbproj.GenerateResource.cache
+\\10.10.0.2\Documentos Desconectados\ENCARGADOIT\Escritorio\Ejecutable Nuevo Busqueda de Articulos 2019\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\BusquedaArticulos.vbproj.CoreCompileInputs.cache
+\\10.10.0.2\Documentos Desconectados\ENCARGADOIT\Escritorio\Ejecutable Nuevo Busqueda de Articulos 2019\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\BusquedaArticulos.vbproj.CopyComplete
+\\10.10.0.2\Documentos Desconectados\ENCARGADOIT\Escritorio\Ejecutable Nuevo Busqueda de Articulos 2019\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\ArticulosVentas.exe
+\\10.10.0.2\Documentos Desconectados\ENCARGADOIT\Escritorio\Ejecutable Nuevo Busqueda de Articulos 2019\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\ArticulosVentas.xml
+\\10.10.0.2\Documentos Desconectados\ENCARGADOIT\Escritorio\Ejecutable Nuevo Busqueda de Articulos 2019\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\ArticulosVentas.pdb
+\\10.10.0.2\Documentos Desconectados\ENCARGADOIT\Escritorio\Ejecutable Nuevo Busqueda de Articulos 2019\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\BusquedaArticulos.vbprojAssemblyReference.cache
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\ArticulosVentas.exe.config
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\ArticulosVentas.exe.manifest
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\ArticulosVentas.application
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\ArticulosVentas.exe
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\ArticulosVentas.pdb
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\ArticulosVentas.xml
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\CrystalDecisions.CrystalReports.Design.dll
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\CrystalDecisions.Data.AdoDotNetInterop.dll
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\CrystalDecisions.ReportSource.dll
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\CrystalDecisions.Shared.dll
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\CrystalDecisions.VSDesigner.dll
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\CrystalDecisions.Web.dll
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\CrystalDecisions.Windows.Forms.dll
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\FlashControlV71.dll
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\Microsoft.ReportViewer.Common.dll
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\Microsoft.ReportViewer.WebForms.dll
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\Microsoft.VisualStudio.Shell.Interop.dll
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\Microsoft.VisualStudio.OLE.Interop.dll
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\Microsoft.VisualStudio.TemplateWizardInterface.dll
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\EnvDTE.dll
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\VSLangProj.dll
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\VsWebSite.Interop.dll
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\EnvDTE80.dll
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\ShockwaveFlashObjects.dll
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\Microsoft.VisualStudio.Shell.Interop.8.0.dll
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\Microsoft.VisualStudio.ProjectAggregator.dll
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\Microsoft.VisualStudio.TextManager.Interop.dll
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\Microsoft.VisualStudio.VSHelp.dll
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\stdole.dll
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\Microsoft.VisualStudio.TextManager.Interop.8.0.dll
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\Microsoft.MSXML.dll
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\Microsoft.ReportViewer.WebForms.xml
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\Microsoft.ReportViewer.WinForms.xml
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\Microsoft.VisualStudio.TemplateWizardInterface.xml
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\ArticulosVentas.Etiquetado.resources
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\ArticulosVentas.Articulos.resources
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\ArticulosVentas.Inicio.resources
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\ArticulosVentas.Movimientos_de_Articulo.resources
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\ArticulosVentas.Resources.resources
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\ArticulosVentas.Pedidos.resources
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\ArticulosVentas.PedidosAnulados.resources
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\BusquedaArticulos.vbproj.GenerateResource.cache
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\BusquedaArticulos.vbproj.CoreCompileInputs.cache
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\ArticulosVentas.TrustInfo.xml
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\ArticulosVentas.exe.manifest
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\ArticulosVentas.application
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\BusquedaArticulos.vbproj.CopyComplete
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\ArticulosVentas.exe
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\ArticulosVentas.xml
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\ArticulosVentas.pdb
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\BusquedaArticulos.vbprojAssemblyReference.cache
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\ArticulosVentas.CodBarra.resources
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos Nuevo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\ArticulosVentas.exe.config
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos Nuevo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\ArticulosVentas.exe.manifest
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos Nuevo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\ArticulosVentas.application
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos Nuevo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\ArticulosVentas.exe
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos Nuevo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\ArticulosVentas.pdb
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos Nuevo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\ArticulosVentas.xml
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos Nuevo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\CrystalDecisions.CrystalReports.Design.dll
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos Nuevo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos Nuevo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\CrystalDecisions.Data.AdoDotNetInterop.dll
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos Nuevo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\CrystalDecisions.ReportSource.dll
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos Nuevo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\CrystalDecisions.Shared.dll
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos Nuevo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\CrystalDecisions.VSDesigner.dll
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos Nuevo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\CrystalDecisions.Web.dll
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos Nuevo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\CrystalDecisions.Windows.Forms.dll
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos Nuevo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\FlashControlV71.dll
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos Nuevo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\Microsoft.ReportViewer.Common.dll
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos Nuevo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\Microsoft.ReportViewer.WebForms.dll
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos Nuevo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos Nuevo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos Nuevo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\Microsoft.VisualStudio.Shell.Interop.dll
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos Nuevo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\Microsoft.VisualStudio.OLE.Interop.dll
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos Nuevo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\Microsoft.VisualStudio.TemplateWizardInterface.dll
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos Nuevo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\EnvDTE.dll
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos Nuevo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\VSLangProj.dll
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos Nuevo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\VsWebSite.Interop.dll
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos Nuevo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\EnvDTE80.dll
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos Nuevo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\ShockwaveFlashObjects.dll
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos Nuevo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\Microsoft.VisualStudio.Shell.Interop.8.0.dll
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos Nuevo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\Microsoft.VisualStudio.ProjectAggregator.dll
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos Nuevo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\Microsoft.VisualStudio.TextManager.Interop.dll
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos Nuevo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\Microsoft.VisualStudio.VSHelp.dll
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos Nuevo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\stdole.dll
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos Nuevo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\Microsoft.VisualStudio.TextManager.Interop.8.0.dll
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos Nuevo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\Microsoft.MSXML.dll
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos Nuevo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\Microsoft.ReportViewer.WebForms.xml
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos Nuevo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\Microsoft.ReportViewer.WinForms.xml
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos Nuevo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\bin\Debug\Microsoft.VisualStudio.TemplateWizardInterface.xml
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos Nuevo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\BusquedaArticulos.vbprojAssemblyReference.cache
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos Nuevo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\ArticulosVentas.CodBarra.resources
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos Nuevo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\ArticulosVentas.Etiquetado.resources
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos Nuevo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\ArticulosVentas.Articulos.resources
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos Nuevo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\ArticulosVentas.Inicio.resources
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos Nuevo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\ArticulosVentas.Movimientos_de_Articulo.resources
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos Nuevo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\ArticulosVentas.Resources.resources
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos Nuevo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\ArticulosVentas.Pedidos.resources
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos Nuevo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\ArticulosVentas.PedidosAnulados.resources
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos Nuevo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\BusquedaArticulos.vbproj.GenerateResource.cache
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos Nuevo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\BusquedaArticulos.vbproj.CoreCompileInputs.cache
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos Nuevo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\ArticulosVentas.TrustInfo.xml
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos Nuevo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\ArticulosVentas.exe.manifest
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos Nuevo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\ArticulosVentas.application
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos Nuevo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\BusquedaArticulos.vbproj.CopyComplete
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos Nuevo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\ArticulosVentas.exe
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos Nuevo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\ArticulosVentas.xml
+C:\Users\ENCARGADOIT\source\repos\Busqueda de Articulos Nuevo\Busqueda de Articulos\BusquedaDinamicaDatagridiview\obj\Debug\ArticulosVentas.pdb

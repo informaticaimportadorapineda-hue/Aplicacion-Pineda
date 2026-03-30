@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <PublishUrlHistory>C:\Users\Usuario2\Desktop\SISTEMA CONSULTA DE ARTICULOS\|\\10.10.0.2\Documentos Desconectados\ENCARGADOIT\Escritorio\Instaladores Imp. Pineda 2020\NUEVO 2020\|\\10.10.0.2\Documentos Desconectados\ENCARGADOIT\Escritorio\NUEVO\|\\10.10.0.2\Documentos Desconectados\ENCARGADOIT\Escritorio\ARREGLADO\|\\10.10.0.2\Documentos Desconectados\ENCARGADOIT\Escritorio\Nuevo\</PublishUrlHistory>
+    <InstallUrlHistory>\\10.10.0.2\ImagenesSAP\SISTEMA CONSULTA DE ARTICULOS\</InstallUrlHistory>
+    <SupportUrlHistory />
+    <UpdateUrlHistory />
+    <BootstrapperUrlHistory />
+    <ErrorReportUrlHistory />
+    <FallbackCulture>en-US</FallbackCulture>
+    <VerifyUploadedFiles>false</VerifyUploadedFiles>
+  </PropertyGroup>
+  <PropertyGroup>
+    <EnableSecurityDebugging>false</EnableSecurityDebugging>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ReferencePath>C:\Program Files (x86)\SAP BusinessObjects\Crystal Reports for .NET Framework 4.0\Common\SAP BusinessObjects Enterprise XI 4.0\win32_x86\dotnet\</ReferencePath>
+  </PropertyGroup>
+</Project>

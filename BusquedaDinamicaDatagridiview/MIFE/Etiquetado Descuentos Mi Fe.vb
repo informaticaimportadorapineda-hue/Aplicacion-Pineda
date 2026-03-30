@@ -1,0 +1,3 @@
+﻿Public Class Etiquetado_Descuentos_Mi_Fe
+
+End Class

@@ -1,0 +1,1564 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{E3B61F9A-47D9-48B3-9F2F-47F43ED2DBEF}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <StartupObject>ArticulosVentas2020.My.MyApplication</StartupObject>
+    <RootNamespace>ArticulosVentas2020</RootNamespace>
+    <AssemblyName>ArticulosVentas2020</AssemblyName>
+    <FileAlignment>512</FileAlignment>
+    <MyType>WindowsForms</MyType>
+    <TargetFrameworkVersion>v4.5</TargetFrameworkVersion>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <PublishUrl>C:\Users\Usuario2\Desktop\SISTEMA CONSULTA DE ARTICULOS\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Unc</InstallFrom>
+    <UpdateEnabled>true</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <InstallUrl>\\10.10.0.2\ImagenesSAP\SISTEMA CONSULTA DE ARTICULOS\</InstallUrl>
+    <MinimumRequiredVersion>1.0.0.47</MinimumRequiredVersion>
+    <ApplicationRevision>123</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <PublishWizardCompleted>true</PublishWizardCompleted>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DocumentationFile>ArticulosVentas2020.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+    <Prefer32Bit>false</Prefer32Bit>
+    <CodeAnalysisRuleSet>AllRules.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DocumentationFile>ArticulosVentas2020.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionExplicit>Off</OptionExplicit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionCompare>Binary</OptionCompare>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionStrict>Off</OptionStrict>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionInfer>Off</OptionInfer>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>logo consulta1.ico</ApplicationIcon>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestCertificateThumbprint>3E1901113FFD6F1C0B233AE4791DDF7A9E4F5440</ManifestCertificateThumbprint>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestKeyFile>BusquedaArticulos2020_2_TemporaryKey.pfx</ManifestKeyFile>
+  </PropertyGroup>
+  <PropertyGroup>
+    <GenerateManifests>true</GenerateManifests>
+  </PropertyGroup>
+  <PropertyGroup>
+    <SignManifests>true</SignManifests>
+  </PropertyGroup>
+  <PropertyGroup>
+    <TargetZone>LocalIntranet</TargetZone>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationManifest>My Project\app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <PropertyGroup>
+    <SignAssembly>true</SignAssembly>
+  </PropertyGroup>
+  <PropertyGroup>
+    <AssemblyOriginatorKeyFile>ImpPineda.pfx</AssemblyOriginatorKeyFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="CRVsPackageLib, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="CrystalDecisions.CrystalReports.Design, Version=13.0.3500.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.CrystalReports.TemplateEngine, Version=13.0.3500.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+      <HintPath>..\..\..\..\..\..\..\Program Files (x86)\SAP BusinessObjects\Crystal Reports for .NET Framework 4.0\Common\SAP BusinessObjects Enterprise XI 4.0\win32_x86\dotnet\CrystalDecisions.CrystalReports.TemplateEngine.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.Data.AdoDotNetInterop, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Enterprise.Viewing.ReportSource, Version=13.0.3500.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+      <HintPath>..\..\..\..\..\..\..\Program Files (x86)\SAP BusinessObjects\Crystal Reports for .NET Framework 4.0\Common\SAP BusinessObjects Enterprise XI 4.0\win32_x86\dotnet\CrystalDecisions.Enterprise.Viewing.ReportSource.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportAppServer.ClientDoc, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportAppServer.CommLayer, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportAppServer.CommonControls, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportAppServer.CommonObjectModel, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportAppServer.Controllers, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportAppServer.CubeDefModel, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportAppServer.DataDefModel, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportAppServer.DataSetConversion, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.ReportAppServer.ObjectFactory, Version=13.0.3500.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+      <HintPath>..\..\..\..\..\..\..\Program Files (x86)\SAP BusinessObjects\Crystal Reports for .NET Framework 4.0\Common\SAP BusinessObjects Enterprise XI 4.0\win32_x86\dotnet\CrystalDecisions.ReportAppServer.ObjectFactory.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportAppServer.Prompting, Version=13.0.3500.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+      <HintPath>..\..\..\..\..\..\..\Program Files (x86)\SAP BusinessObjects\Crystal Reports for .NET Framework 4.0\Common\SAP BusinessObjects Enterprise XI 4.0\win32_x86\dotnet\CrystalDecisions.ReportAppServer.Prompting.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportAppServer.ReportDefModel, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportAppServer.XmlSerialize, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportSource, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Shared, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.VSDesigner, Version=13.0.3500.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Web, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Windows.Forms, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="FlashControlV71, Version=1.0.3187.32366, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+    <Reference Include="Microsoft.ReportViewer.Common, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL" />
+    <Reference Include="Microsoft.ReportViewer.WebForms, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL" />
+    <Reference Include="Microsoft.ReportViewer.WinForms, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL" />
+    <Reference Include="PresentationCore" />
+    <Reference Include="PresentationFramework" />
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xaml" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="WindowsBase" />
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Data" />
+    <Import Include="System.Drawing" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Windows.Forms" />
+    <Import Include="System.Linq" />
+    <Import Include="System.Xml.Linq" />
+    <Import Include="System.Threading.Tasks" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="ASISTENCIA\Asistencia Visitas.Designer.vb">
+      <DependentUpon>Asistencia Visitas.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ASISTENCIA\Asistencia Visitas.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ASISTENCIA\clientes.Designer.vb">
+      <DependentUpon>clientes.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ASISTENCIA\clientes.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ASISTENCIA\login.Designer.vb">
+      <DependentUpon>login.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ASISTENCIA\login.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ASISTENCIA\Reporte de Visitas.Designer.vb">
+      <DependentUpon>Reporte de Visitas.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ASISTENCIA\Reporte de Visitas.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ASISTENCIA\Reportes\Visitas de clientes.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Visitas de clientes.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="ClsResizeForm.vb" />
+    <Compile Include="Cod. Barra5.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Cod. Barra5.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="CONEXION\BaseDeDatos.vb" />
+    <Compile Include="CONEXION\BD.vb" />
+    <Compile Include="CONEXION\BDN.vb" />
+    <Compile Include="CONEXION\Ds_Etiquetas.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Ds_Etiquetas.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Ds_viñetas.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Ds_viñetas.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Ds_viñetas.vb">
+      <DependentUpon>Ds_viñetas.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="etiquetas-descuentos fe.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>etiquetas-descuentos fe.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="etiquetas-descuentos.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>etiquetas-descuentos.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="FUERA DE SISTEMAS\MovimientosFS.Designer.vb">
+      <DependentUpon>MovimientosFS.vb</DependentUpon>
+    </Compile>
+    <Compile Include="FUERA DE SISTEMAS\MovimientosFS.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IMPOR\InicioImp.Designer.vb">
+      <DependentUpon>InicioImp.vb</DependentUpon>
+    </Compile>
+    <Compile Include="IMPOR\InicioImp.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FUERA DE SISTEMAS\ubicacionesfs.Designer.vb">
+      <DependentUpon>ubicacionesfs.vb</DependentUpon>
+    </Compile>
+    <Compile Include="FUERA DE SISTEMAS\ubicacionesfs.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IMPOR\Facturacion.Designer.vb">
+      <DependentUpon>Facturacion.vb</DependentUpon>
+    </Compile>
+    <Compile Include="IMPOR\Facturacion.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MIFE\Etiquetado Contenedor Fe.Designer.vb">
+      <DependentUpon>Etiquetado Contenedor Fe.vb</DependentUpon>
+    </Compile>
+    <Compile Include="MIFE\Etiquetado Contenedor Fe.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MIFE\Etiquetado Descuentos Mi Fe.Designer.vb">
+      <DependentUpon>Etiquetado Descuentos Mi Fe.vb</DependentUpon>
+    </Compile>
+    <Compile Include="MIFE\Etiquetado Descuentos Mi Fe.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MIFE\Reporte Transferencias Mi Fe.Designer.vb">
+      <DependentUpon>Reporte Transferencias Mi Fe.vb</DependentUpon>
+    </Compile>
+    <Compile Include="MIFE\Reporte Transferencias Mi Fe.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MIFE\Reportes\Articulos-Ult-Compra-y-Venta-Fe.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Articulos-Ult-Compra-y-Venta-Fe.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="MIFE\Reportes\Tranferencias Mi Fe.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Tranferencias Mi Fe.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="MIFE\ubicacionesfe.Designer.vb">
+      <DependentUpon>ubicacionesfe.vb</DependentUpon>
+    </Compile>
+    <Compile Include="MIFE\ubicacionesfe.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PINEDA\Compras.Designer.vb">
+      <DependentUpon>Compras.vb</DependentUpon>
+    </Compile>
+    <Compile Include="PINEDA\Compras.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PINEDA\Etiquetado Contenedor Pineda.Designer.vb">
+      <DependentUpon>Etiquetado Contenedor Pineda.vb</DependentUpon>
+    </Compile>
+    <Compile Include="PINEDA\Etiquetado Contenedor Pineda.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PINEDA\Etiquetado Descuentos.Designer.vb">
+      <DependentUpon>Etiquetado Descuentos.vb</DependentUpon>
+    </Compile>
+    <Compile Include="PINEDA\Etiquetado Descuentos.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PINEDA\Etiquetas WP.Designer.vb">
+      <DependentUpon>Etiquetas WP.vb</DependentUpon>
+    </Compile>
+    <Compile Include="PINEDA\Etiquetas WP.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PINEDA\Pagos.Designer.vb">
+      <DependentUpon>Pagos.vb</DependentUpon>
+    </Compile>
+    <Compile Include="PINEDA\Pagos.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PINEDA\Reporte Transferencias.Designer.vb">
+      <DependentUpon>Reporte Transferencias.vb</DependentUpon>
+    </Compile>
+    <Compile Include="PINEDA\Reporte Transferencias.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PINEDA\Reportes\Articulos-Ult-Compra-y-Venta-Pi.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Articulos-Ult-Compra-y-Venta-Pi.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cargar.vb" />
+    <Compile Include="Cod. Barra2.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Cod. Barra2.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cod. Barra3.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Cod. Barra3.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Cod. Barra4.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Cod. Barra4.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Ds_Etiquetas.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Ds_Etiquetas.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Ds_Etiquetas.vb">
+      <DependentUpon>Ds_Etiquetas.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="MIFE\Reportes\etiqueta-originalMiFe.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>etiqueta-originalMiFe.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="PINEDA\Reportes\etiquetas-contenedor.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>etiquetas-contenedor.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="MIFE\Reportes\etiquetas-contenedor2.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>etiquetas-contenedor2.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="PINEDA\Reportes\etiquetas-detalle.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>etiquetas-detalle.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="MIFE\Reportes\etiquetas-originalMiFe.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>etiquetas-originalMiFe.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="FUERA DE SISTEMAS\ArticulosFS.Designer.vb">
+      <DependentUpon>ArticulosFS.vb</DependentUpon>
+    </Compile>
+    <Compile Include="FUERA DE SISTEMAS\ArticulosFS.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FUERA DE SISTEMAS\Etiquetado FS.Designer.vb">
+      <DependentUpon>Etiquetado FS.vb</DependentUpon>
+    </Compile>
+    <Compile Include="FUERA DE SISTEMAS\Etiquetado FS.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FUERA DE SISTEMAS\Etiquetas Fs.Designer.vb">
+      <DependentUpon>Etiquetas Fs.vb</DependentUpon>
+    </Compile>
+    <Compile Include="FUERA DE SISTEMAS\Etiquetas Fs.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FUERA DE SISTEMAS\Reportes\etiquetas-originalFS.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>etiquetas-originalFS.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="FUERA DE SISTEMAS\Inicio FS.Designer.vb">
+      <DependentUpon>Inicio FS.vb</DependentUpon>
+    </Compile>
+    <Compile Include="FUERA DE SISTEMAS\Inicio FS.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FUERA DE SISTEMAS\InicioFS.Designer.vb">
+      <DependentUpon>InicioFS.vb</DependentUpon>
+    </Compile>
+    <Compile Include="FUERA DE SISTEMAS\InicioFS.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MIFE\ArticulosFe.Designer.vb">
+      <DependentUpon>ArticulosFe.vb</DependentUpon>
+    </Compile>
+    <Compile Include="MIFE\ArticulosFe.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MIFE\ETIQUETADO MI FE.Designer.vb">
+      <DependentUpon>ETIQUETADO MI FE.vb</DependentUpon>
+    </Compile>
+    <Compile Include="MIFE\ETIQUETADO MI FE.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MIFE\Etiquetas Mi Fe.Designer.vb">
+      <DependentUpon>Etiquetas Mi Fe.vb</DependentUpon>
+    </Compile>
+    <Compile Include="MIFE\Etiquetas Mi Fe.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MIFE\Inicio Mi Fe.Designer.vb">
+      <DependentUpon>Inicio Mi Fe.vb</DependentUpon>
+    </Compile>
+    <Compile Include="MIFE\Inicio Mi Fe.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MIFE\InicioMiFe.Designer.vb">
+      <DependentUpon>InicioMiFe.vb</DependentUpon>
+    </Compile>
+    <Compile Include="MIFE\InicioMiFe.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MIFE\Movimiento de ArticulosFe.Designer.vb">
+      <DependentUpon>Movimiento de ArticulosFe.vb</DependentUpon>
+    </Compile>
+    <Compile Include="MIFE\Movimiento de ArticulosFe.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MIFE\Pedidos Anulados Mi Fe.Designer.vb">
+      <DependentUpon>Pedidos Anulados Mi Fe.vb</DependentUpon>
+    </Compile>
+    <Compile Include="MIFE\Pedidos Anulados Mi Fe.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MIFE\Pedidos Mi Fe.Designer.vb">
+      <DependentUpon>Pedidos Mi Fe.vb</DependentUpon>
+    </Compile>
+    <Compile Include="MIFE\Pedidos Mi Fe.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MIFE\Reportes\Reporte de Pedidos Anulados Mi Fe.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reporte de Pedidos Anulados Mi Fe.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="MIFE\Reportes\Reporte de Pedidos Mi Fe.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reporte de Pedidos Mi Fe.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="MIFE\Ult Compra y Venta Mi Fe.Designer.vb">
+      <DependentUpon>Ult Compra y Venta Mi Fe.vb</DependentUpon>
+    </Compile>
+    <Compile Include="MIFE\Ult Compra y Venta Mi Fe.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="PINEDA\Articulos.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PINEDA\Articulos.Designer.vb">
+      <DependentUpon>Articulos.vb</DependentUpon>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PINEDA\CodeBars Editable.Designer.vb">
+      <DependentUpon>CodeBars Editable.vb</DependentUpon>
+    </Compile>
+    <Compile Include="PINEDA\CodeBars Editable.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PINEDA\Etiquetado Detalle.Designer.vb">
+      <DependentUpon>Etiquetado Detalle.vb</DependentUpon>
+    </Compile>
+    <Compile Include="PINEDA\Etiquetado Detalle.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PINEDA\Etiquetado.Designer.vb">
+      <DependentUpon>Etiquetado.vb</DependentUpon>
+    </Compile>
+    <Compile Include="PINEDA\Etiquetado.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PINEDA\Reportes\etiquetas-nuevo.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>etiquetas-nuevo.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="PINEDA\Reportes\etiquetas-nuevo1.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>etiquetas-nuevo1.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="PINEDA\Reportes\etiquetas-original.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>etiquetas-original.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="PINEDA\Inicio Pineda.Designer.vb">
+      <DependentUpon>Inicio Pineda.vb</DependentUpon>
+    </Compile>
+    <Compile Include="PINEDA\Inicio Pineda.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Inicio Sistemas.Designer.vb">
+      <DependentUpon>Inicio Sistemas.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Inicio Sistemas.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PINEDA\InicioPineda.Designer.vb">
+      <DependentUpon>InicioPineda.vb</DependentUpon>
+    </Compile>
+    <Compile Include="PINEDA\InicioPineda.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PINEDA\Movimientos de Articulo.Designer.vb">
+      <DependentUpon>Movimientos de Articulo.vb</DependentUpon>
+    </Compile>
+    <Compile Include="PINEDA\Movimientos de Articulo.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="PINEDA\Pedidos Anulados Pineda.Designer.vb">
+      <DependentUpon>Pedidos Anulados Pineda.vb</DependentUpon>
+    </Compile>
+    <Compile Include="PINEDA\Pedidos Anulados Pineda.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PINEDA\Pedidos Pineda.Designer.vb">
+      <DependentUpon>Pedidos Pineda.vb</DependentUpon>
+    </Compile>
+    <Compile Include="PINEDA\Pedidos Pineda.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PINEDA\Etiquetado Pineda.Designer.vb">
+      <DependentUpon>Etiquetado Pineda.vb</DependentUpon>
+    </Compile>
+    <Compile Include="PINEDA\Etiquetado Pineda.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PINEDA\Reportes\etiqueta-wp.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>etiqueta-wp.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="PINEDA\Reportes\Reporte de Pedidos Anulados Pineda.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reporte de Pedidos Anulados Pineda.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="PINEDA\Reportes\Reporte de Pedidos Pineda.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reporte de Pedidos Pineda.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="PINEDA\Reportes\Ruta.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Ruta.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="PINEDA\Reportes\Tranferencias.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Tranferencias.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="PINEDA\Reportes\viñetas.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>viñetas.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="PINEDA\Ubicaciones.Designer.vb">
+      <DependentUpon>Ubicaciones.vb</DependentUpon>
+    </Compile>
+    <Compile Include="PINEDA\Ubicaciones.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PINEDA\Ult Compra y Venta.Designer.vb">
+      <DependentUpon>Ult Compra y Venta.vb</DependentUpon>
+    </Compile>
+    <Compile Include="PINEDA\Ult Compra y Venta.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PINEDA\Viñetas Pineda.Designer.vb">
+      <DependentUpon>Viñetas Pineda.vb</DependentUpon>
+    </Compile>
+    <Compile Include="PINEDA\Viñetas Pineda.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reporte de Tranferencias.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reporte de Tranferencias.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="ASISTENCIA\Asistencia Visitas.resx">
+      <DependentUpon>Asistencia Visitas.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ASISTENCIA\clientes.resx">
+      <DependentUpon>clientes.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ASISTENCIA\login.resx">
+      <DependentUpon>login.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ASISTENCIA\Reporte de Visitas.resx">
+      <DependentUpon>Reporte de Visitas.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ASISTENCIA\Reportes\Visitas de clientes.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Visitas de clientes.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cod. Barra5.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Cod. Barra5.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="etiquetas-descuentos fe.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>etiquetas-descuentos fe.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="etiquetas-descuentos.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>etiquetas-descuentos.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FUERA DE SISTEMAS\MovimientosFS.resx">
+      <DependentUpon>MovimientosFS.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IMPOR\Facturacion.resx">
+      <DependentUpon>Facturacion.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IMPOR\InicioImp.resx">
+      <DependentUpon>InicioImp.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FUERA DE SISTEMAS\ubicacionesfs.resx">
+      <DependentUpon>ubicacionesfs.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MIFE\Etiquetado Contenedor Fe.resx">
+      <DependentUpon>Etiquetado Contenedor Fe.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MIFE\Etiquetado Descuentos Mi Fe.resx">
+      <DependentUpon>Etiquetado Descuentos Mi Fe.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MIFE\Reporte Transferencias Mi Fe.resx">
+      <DependentUpon>Reporte Transferencias Mi Fe.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MIFE\Reportes\Articulos-Ult-Compra-y-Venta-Fe.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Articulos-Ult-Compra-y-Venta-Fe.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MIFE\Reportes\Tranferencias Mi Fe.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Tranferencias Mi Fe.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MIFE\ubicacionesfe.resx">
+      <DependentUpon>ubicacionesfe.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PINEDA\Compras.resx">
+      <DependentUpon>Compras.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PINEDA\Etiquetado Contenedor Pineda.resx">
+      <DependentUpon>Etiquetado Contenedor Pineda.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PINEDA\Etiquetado Descuentos.resx">
+      <DependentUpon>Etiquetado Descuentos.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PINEDA\Etiquetas WP.resx">
+      <DependentUpon>Etiquetas WP.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PINEDA\Pagos.resx">
+      <DependentUpon>Pagos.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PINEDA\Reporte Transferencias.resx">
+      <DependentUpon>Reporte Transferencias.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PINEDA\Reportes\Articulos-Ult-Compra-y-Venta-Pi.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Articulos-Ult-Compra-y-Venta-Pi.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cod. Barra2.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Cod. Barra2.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cod. Barra3.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Cod. Barra3.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cod. Barra4.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Cod. Barra4.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MIFE\Reportes\etiqueta-originalMiFe.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>etiqueta-originalMiFe.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PINEDA\Reportes\etiquetas-contenedor.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>etiquetas-contenedor.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MIFE\Reportes\etiquetas-contenedor2.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>etiquetas-contenedor2.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PINEDA\Reportes\etiquetas-detalle.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>etiquetas-detalle.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MIFE\Reportes\etiquetas-originalMiFe.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>etiquetas-originalMiFe.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FUERA DE SISTEMAS\ArticulosFS.resx">
+      <DependentUpon>ArticulosFS.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FUERA DE SISTEMAS\Etiquetado FS.resx">
+      <DependentUpon>Etiquetado FS.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FUERA DE SISTEMAS\Etiquetas Fs.resx">
+      <DependentUpon>Etiquetas Fs.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FUERA DE SISTEMAS\Reportes\etiquetas-originalFS.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>etiquetas-originalFS.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FUERA DE SISTEMAS\Inicio FS.resx">
+      <DependentUpon>Inicio FS.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FUERA DE SISTEMAS\InicioFS.resx">
+      <DependentUpon>InicioFS.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MIFE\ArticulosFe.resx">
+      <DependentUpon>ArticulosFe.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MIFE\ETIQUETADO MI FE.resx">
+      <DependentUpon>ETIQUETADO MI FE.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MIFE\Etiquetas Mi Fe.resx">
+      <DependentUpon>Etiquetas Mi Fe.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MIFE\Inicio Mi Fe.resx">
+      <DependentUpon>Inicio Mi Fe.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MIFE\InicioMiFe.resx">
+      <DependentUpon>InicioMiFe.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MIFE\Movimiento de ArticulosFe.resx">
+      <DependentUpon>Movimiento de ArticulosFe.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MIFE\Pedidos Anulados Mi Fe.resx">
+      <DependentUpon>Pedidos Anulados Mi Fe.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MIFE\Pedidos Mi Fe.resx">
+      <DependentUpon>Pedidos Mi Fe.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MIFE\Reportes\Reporte de Pedidos Anulados Mi Fe.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Reporte de Pedidos Anulados Mi Fe.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MIFE\Reportes\Reporte de Pedidos Mi Fe.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Reporte de Pedidos Mi Fe.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MIFE\Ult Compra y Venta Mi Fe.resx">
+      <DependentUpon>Ult Compra y Venta Mi Fe.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PINEDA\Articulos.resx">
+      <DependentUpon>Articulos.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PINEDA\CodeBars Editable.resx">
+      <DependentUpon>CodeBars Editable.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PINEDA\Etiquetado Detalle.resx">
+      <DependentUpon>Etiquetado Detalle.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PINEDA\Etiquetado.resx">
+      <DependentUpon>Etiquetado.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PINEDA\Reportes\etiquetas-nuevo.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>etiquetas-nuevo.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PINEDA\Reportes\etiquetas-nuevo1.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>etiquetas-nuevo1.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PINEDA\Reportes\etiquetas-original.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>etiquetas-original.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PINEDA\Inicio Pineda.resx">
+      <DependentUpon>Inicio Pineda.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Inicio Sistemas.resx">
+      <DependentUpon>Inicio Sistemas.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PINEDA\InicioPineda.resx">
+      <DependentUpon>InicioPineda.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PINEDA\Movimientos de Articulo.resx">
+      <DependentUpon>Movimientos de Articulo.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <SubType>Designer</SubType>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PINEDA\Pedidos Anulados Pineda.resx">
+      <DependentUpon>Pedidos Anulados Pineda.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PINEDA\Pedidos Pineda.resx">
+      <DependentUpon>Pedidos Pineda.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PINEDA\Etiquetado Pineda.resx">
+      <DependentUpon>Etiquetado Pineda.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PINEDA\Reportes\etiqueta-wp.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>etiqueta-wp.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PINEDA\Reportes\Reporte de Pedidos Anulados Pineda.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Reporte de Pedidos Anulados Pineda.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PINEDA\Reportes\Reporte de Pedidos Pineda.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Reporte de Pedidos Pineda.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PINEDA\Reportes\Ruta.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Ruta.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PINEDA\Reportes\Tranferencias.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Tranferencias.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PINEDA\Reportes\viñetas.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>viñetas.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PINEDA\Ubicaciones.resx">
+      <DependentUpon>Ubicaciones.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PINEDA\Ult Compra y Venta.resx">
+      <DependentUpon>Ult Compra y Venta.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PINEDA\Viñetas Pineda.resx">
+      <DependentUpon>Viñetas Pineda.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reporte de Tranferencias.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Reporte de Tranferencias.vb</LastGenOutput>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="BusquedaArticulos2020_1_TemporaryKey.pfx" />
+    <None Include="BusquedaArticulos2020_2_TemporaryKey.pfx" />
+    <None Include="BusquedaArticulos2020_TemporaryKey.pfx" />
+    <None Include="BusquedaArticulos_TemporaryKey.pfx" />
+    <None Include="CONEXION\Ds_Etiquetas.xsc">
+      <DependentUpon>Ds_Etiquetas.xsd</DependentUpon>
+    </None>
+    <None Include="CONEXION\Ds_Etiquetas.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Ds_Etiquetas.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="CONEXION\Ds_Etiquetas.xss">
+      <DependentUpon>Ds_Etiquetas.xsd</DependentUpon>
+    </None>
+    <None Include="Ds_Etiquetas.xsc">
+      <DependentUpon>Ds_Etiquetas.xsd</DependentUpon>
+    </None>
+    <None Include="Ds_Etiquetas.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Ds_Etiquetas.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="Ds_Etiquetas.xss">
+      <DependentUpon>Ds_Etiquetas.xsd</DependentUpon>
+    </None>
+    <None Include="Ds_viñetas.xsc">
+      <DependentUpon>Ds_viñetas.xsd</DependentUpon>
+    </None>
+    <None Include="Ds_viñetas.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Ds_viñetas.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="Ds_viñetas.xss">
+      <DependentUpon>Ds_viñetas.xsd</DependentUpon>
+    </None>
+    <None Include="ImpPineda.pfx" />
+    <None Include="PINEDA\Reportes\etiquetas-original-1.rpt" />
+    <None Include="My Project\app.manifest" />
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="My Project\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="icono articulos.ico" />
+    <Content Include="logo consulta.ico" />
+    <Content Include="logo consulta1.ico" />
+    <Content Include="logo.ico" />
+    <None Include="Resources\report.png" />
+    <None Include="Resources\pngegg.png" />
+    <None Include="Resources\recha.png" />
+    <None Include="Resources\ped.png" />
+    <None Include="Resources\pro1.png" />
+    <None Include="Resources\pro.png" />
+    <None Include="Resources\salirini.png" />
+    <None Include="Resources\sistema2.png" />
+    <None Include="Resources\salirfs.png" />
+    <None Include="Resources\salir1.png" />
+    <None Include="Resources\salir.png" />
+    <None Include="Resources\res.png" />
+    <None Include="Resources\sistema1.png" />
+    <None Include="Resources\sistema.png" />
+    <None Include="Resources\sistemas.png" />
+    <None Include="Resources\pedido.png" />
+    <None Include="Resources\producto.png" />
+    <None Include="Resources\no encontrada.jpg" />
+    <None Include="Resources\caja.png" />
+    <None Include="Resources\cancelar.png" />
+    <None Include="Resources\escaner-de-codigo-de-barras.png" />
+    <None Include="Resources\escaneo-de-codigo-de-barras.png" />
+    <None Include="Resources\codigo-de-barras.png" />
+    <None Include="Resources\escaner-de-codigo-de-barras %282%29.png" />
+    <None Include="Resources\logo IMPORTADORA PINEDA1.png" />
+    <None Include="Resources\LOGO fe1.png" />
+    <None Include="Resources\fondo.png" />
+    <None Include="Resources\Logo FS.png" />
+    <None Include="Resources\Logo FS1.png" />
+    <None Include="Resources\Logo Importadora Mi Fe1.png" />
+    <None Include="Resources\logo IMPORTADORA PINEDA11.png" />
+    <None Include="Resources\Fondo FS.jpg" />
+    <None Include="Resources\compras.png" />
+    <None Include="Resources\impresora.png" />
+    <None Include="Resources\escaner21.png" />
+    <None Include="Resources\escaner31.png" />
+    <None Include="Resources\cerrar.png" />
+    <None Include="Resources\maxi.png" />
+    <None Include="Resources\minimazar.png" />
+    <None Include="Resources\Logo Importadora Pineda.png" />
+    <None Include="Resources\Logo Importadora Mi Fe.png" />
+    <None Include="Resources\LOGO fe blanco.png" />
+    <None Include="Resources\articulos.png" />
+    <None Include="Resources\Logo FS2.png" />
+    <None Include="Resources\Logo FS11.png" />
+    <None Include="Resources\mov.png" />
+    <None Include="Resources\esc 2.png" />
+    <None Include="Resources\atras.png" />
+    <None Include="Resources\flecha.png" />
+    <None Include="Resources\buscar.png" />
+    <None Include="Resources\agregar ubicacion.png" />
+    <None Include="Resources\guardar.png" />
+    <None Include="Resources\buscar ubicacion.png" />
+    <None Include="Resources\Mobile-Menu-Icon.png" />
+    <None Include="Resources\icon_reporte3.png" />
+    <None Include="Resources\icon_reporte1.png" />
+    <None Include="Resources\icon_reporte2.png" />
+    <None Include="Resources\grafico-de-barras.png" />
+    <None Include="Resources\factura.png" />
+    <None Include="Resources\borrar-archivo.png" />
+    <None Include="Resources\cepillar.png" />
+    <None Include="Resources\documento.png" />
+    <None Include="Resources\expediente.png" />
+    <None Include="Resources\lupa.png" />
+    <Content Include="Resources\noencontrada.jpg" />
+    <None Include="Resources\Image1.bmp" />
+    <None Include="Resources\interior-sala-grunge-3d-foco-fondo-ambiente-ahumado_1048-11333 - copia.png" />
+    <None Include="Resources\1500x844_sistema_informacion_seguridad.jpg" />
+    <None Include="Resources\INICIO.jpg" />
+    <None Include="Resources\banner-front2-1.jpg" />
+    <None Include="Resources\banner-front2.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.5">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4.5 %28x86 and x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Client.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1 Client Profile</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{C0C07587-41A7-46C8-8FBD-3F9C8EBE2DDC}" />
+  </ItemGroup>
+  <ItemGroup>
+    <PublishFile Include="AxShockwaveFlashObjects">
+      <Visible>False</Visible>
+      <Group>
+      </Group>
+      <TargetPath>
+      </TargetPath>
+      <PublishState>Include</PublishState>
+      <IncludeHash>True</IncludeHash>
+      <FileType>Assembly</FileType>
+    </PublishFile>
+    <PublishFile Include="CrystalDecisions.CrystalReports.Design">
+      <Visible>False</Visible>
+      <Group>
+      </Group>
+      <TargetPath>
+      </TargetPath>
+      <PublishState>Include</PublishState>
+      <IncludeHash>True</IncludeHash>
+      <FileType>Assembly</FileType>
+    </PublishFile>
+    <PublishFile Include="CrystalDecisions.CrystalReports.Engine">
+      <Visible>False</Visible>
+      <Group>
+      </Group>
+      <TargetPath>
+      </TargetPath>
+      <PublishState>Include</PublishState>
+      <IncludeHash>True</IncludeHash>
+      <FileType>Assembly</FileType>
+    </PublishFile>
+    <PublishFile Include="CrystalDecisions.Data.AdoDotNetInterop">
+      <Visible>False</Visible>
+      <Group>
+      </Group>
+      <TargetPath>
+      </TargetPath>
+      <PublishState>Include</PublishState>
+      <IncludeHash>True</IncludeHash>
+      <FileType>Assembly</FileType>
+    </PublishFile>
+    <PublishFile Include="CrystalDecisions.ReportAppServer.ClientDoc">
+      <Visible>False</Visible>
+      <Group>
+      </Group>
+      <TargetPath>
+      </TargetPath>
+      <PublishState>Include</PublishState>
+      <IncludeHash>True</IncludeHash>
+      <FileType>Assembly</FileType>
+    </PublishFile>
+    <PublishFile Include="CrystalDecisions.ReportAppServer.CommLayer">
+      <Visible>False</Visible>
+      <Group>
+      </Group>
+      <TargetPath>
+      </TargetPath>
+      <PublishState>Include</PublishState>
+      <IncludeHash>True</IncludeHash>
+      <FileType>Assembly</FileType>
+    </PublishFile>
+    <PublishFile Include="CrystalDecisions.ReportAppServer.CommonControls">
+      <Visible>False</Visible>
+      <Group>
+      </Group>
+      <TargetPath>
+      </TargetPath>
+      <PublishState>Include</PublishState>
+      <IncludeHash>True</IncludeHash>
+      <FileType>Assembly</FileType>
+    </PublishFile>
+    <PublishFile Include="CrystalDecisions.ReportAppServer.CommonObjectModel">
+      <Visible>False</Visible>
+      <Group>
+      </Group>
+      <TargetPath>
+      </TargetPath>
+      <PublishState>Include</PublishState>
+      <IncludeHash>True</IncludeHash>
+      <FileType>Assembly</FileType>
+    </PublishFile>
+    <PublishFile Include="CrystalDecisions.ReportAppServer.Controllers">
+      <Visible>False</Visible>
+      <Group>
+      </Group>
+      <TargetPath>
+      </TargetPath>
+      <PublishState>Include</PublishState>
+      <IncludeHash>True</IncludeHash>
+      <FileType>Assembly</FileType>
+    </PublishFile>
+    <PublishFile Include="CrystalDecisions.ReportAppServer.CubeDefModel">
+      <Visible>False</Visible>
+      <Group>
+      </Group>
+      <TargetPath>
+      </TargetPath>
+      <PublishState>Include</PublishState>
+      <IncludeHash>True</IncludeHash>
+      <FileType>Assembly</FileType>
+    </PublishFile>
+    <PublishFile Include="CrystalDecisions.ReportAppServer.DataDefModel">
+      <Visible>False</Visible>
+      <Group>
+      </Group>
+      <TargetPath>
+      </TargetPath>
+      <PublishState>Include</PublishState>
+      <IncludeHash>True</IncludeHash>
+      <FileType>Assembly</FileType>
+    </PublishFile>
+    <PublishFile Include="CrystalDecisions.ReportAppServer.DataSetConversion">
+      <Visible>False</Visible>
+      <Group>
+      </Group>
+      <TargetPath>
+      </TargetPath>
+      <PublishState>Include</PublishState>
+      <IncludeHash>True</IncludeHash>
+      <FileType>Assembly</FileType>
+    </PublishFile>
+    <PublishFile Include="CrystalDecisions.ReportAppServer.ObjectFactory">
+      <Visible>False</Visible>
+      <Group>
+      </Group>
+      <TargetPath>
+      </TargetPath>
+      <PublishState>Include</PublishState>
+      <IncludeHash>True</IncludeHash>
+      <FileType>Assembly</FileType>
+    </PublishFile>
+    <PublishFile Include="CrystalDecisions.ReportAppServer.Prompting">
+      <Visible>False</Visible>
+      <Group>
+      </Group>
+      <TargetPath>
+      </TargetPath>
+      <PublishState>Include</PublishState>
+      <IncludeHash>True</IncludeHash>
+      <FileType>Assembly</FileType>
+    </PublishFile>
+    <PublishFile Include="CrystalDecisions.ReportAppServer.ReportDefModel">
+      <Visible>False</Visible>
+      <Group>
+      </Group>
+      <TargetPath>
+      </TargetPath>
+      <PublishState>Include</PublishState>
+      <IncludeHash>True</IncludeHash>
+      <FileType>Assembly</FileType>
+    </PublishFile>
+    <PublishFile Include="CrystalDecisions.ReportAppServer.XmlSerialize">
+      <Visible>False</Visible>
+      <Group>
+      </Group>
+      <TargetPath>
+      </TargetPath>
+      <PublishState>Include</PublishState>
+      <IncludeHash>True</IncludeHash>
+      <FileType>Assembly</FileType>
+    </PublishFile>
+    <PublishFile Include="CrystalDecisions.ReportSource">
+      <Visible>False</Visible>
+      <Group>
+      </Group>
+      <TargetPath>
+      </TargetPath>
+      <PublishState>Include</PublishState>
+      <IncludeHash>True</IncludeHash>
+      <FileType>Assembly</FileType>
+    </PublishFile>
+    <PublishFile Include="CrystalDecisions.Shared">
+      <Visible>False</Visible>
+      <Group>
+      </Group>
+      <TargetPath>
+      </TargetPath>
+      <PublishState>Include</PublishState>
+      <IncludeHash>True</IncludeHash>
+      <FileType>Assembly</FileType>
+    </PublishFile>
+    <PublishFile Include="CrystalDecisions.VSDesigner">
+      <Visible>False</Visible>
+      <Group>
+      </Group>
+      <TargetPath>
+      </TargetPath>
+      <PublishState>Include</PublishState>
+      <IncludeHash>True</IncludeHash>
+      <FileType>Assembly</FileType>
+    </PublishFile>
+    <PublishFile Include="CrystalDecisions.Web">
+      <Visible>False</Visible>
+      <Group>
+      </Group>
+      <TargetPath>
+      </TargetPath>
+      <PublishState>Include</PublishState>
+      <IncludeHash>True</IncludeHash>
+      <FileType>Assembly</FileType>
+    </PublishFile>
+    <PublishFile Include="CrystalDecisions.Windows.Forms">
+      <Visible>False</Visible>
+      <Group>
+      </Group>
+      <TargetPath>
+      </TargetPath>
+      <PublishState>Include</PublishState>
+      <IncludeHash>True</IncludeHash>
+      <FileType>Assembly</FileType>
+    </PublishFile>
+    <PublishFile Include="EnvDTE">
+      <Visible>False</Visible>
+      <Group>
+      </Group>
+      <TargetPath>
+      </TargetPath>
+      <PublishState>Include</PublishState>
+      <IncludeHash>True</IncludeHash>
+      <FileType>Assembly</FileType>
+    </PublishFile>
+    <PublishFile Include="EnvDTE80">
+      <Visible>False</Visible>
+      <Group>
+      </Group>
+      <TargetPath>
+      </TargetPath>
+      <PublishState>Include</PublishState>
+      <IncludeHash>True</IncludeHash>
+      <FileType>Assembly</FileType>
+    </PublishFile>
+    <PublishFile Include="FlashControlV71">
+      <Visible>False</Visible>
+      <Group>
+      </Group>
+      <TargetPath>
+      </TargetPath>
+      <PublishState>Include</PublishState>
+      <IncludeHash>True</IncludeHash>
+      <FileType>Assembly</FileType>
+    </PublishFile>
+    <PublishFile Include="icono articulos.ico">
+      <Visible>False</Visible>
+      <Group>
+      </Group>
+      <TargetPath>
+      </TargetPath>
+      <PublishState>Include</PublishState>
+      <IncludeHash>True</IncludeHash>
+      <FileType>File</FileType>
+    </PublishFile>
+    <PublishFile Include="log4net">
+      <Visible>False</Visible>
+      <Group>
+      </Group>
+      <TargetPath>
+      </TargetPath>
+      <PublishState>Include</PublishState>
+      <IncludeHash>True</IncludeHash>
+      <FileType>Assembly</FileType>
+    </PublishFile>
+    <PublishFile Include="logo.ico">
+      <Visible>False</Visible>
+      <Group>
+      </Group>
+      <TargetPath>
+      </TargetPath>
+      <PublishState>Include</PublishState>
+      <IncludeHash>True</IncludeHash>
+      <FileType>File</FileType>
+    </PublishFile>
+    <PublishFile Include="Microsoft.MSXML">
+      <Visible>False</Visible>
+      <Group>
+      </Group>
+      <TargetPath>
+      </TargetPath>
+      <PublishState>Include</PublishState>
+      <IncludeHash>True</IncludeHash>
+      <FileType>Assembly</FileType>
+    </PublishFile>
+    <PublishFile Include="Microsoft.ReportViewer.Common">
+      <Visible>False</Visible>
+      <Group>
+      </Group>
+      <TargetPath>
+      </TargetPath>
+      <PublishState>Include</PublishState>
+      <IncludeHash>True</IncludeHash>
+      <FileType>Assembly</FileType>
+    </PublishFile>
+    <PublishFile Include="Microsoft.ReportViewer.DataVisualization">
+      <Visible>False</Visible>
+      <Group>
+      </Group>
+      <TargetPath>
+      </TargetPath>
+      <PublishState>Include</PublishState>
+      <IncludeHash>True</IncludeHash>
+      <FileType>Assembly</FileType>
+    </PublishFile>
+    <PublishFile Include="Microsoft.ReportViewer.ProcessingObjectModel">
+      <Visible>False</Visible>
+      <Group>
+      </Group>
+      <TargetPath>
+      </TargetPath>
+      <PublishState>Include</PublishState>
+      <IncludeHash>True</IncludeHash>
+      <FileType>Assembly</FileType>
+    </PublishFile>
+    <PublishFile Include="Microsoft.ReportViewer.WebForms">
+      <Visible>False</Visible>
+      <Group>
+      </Group>
+      <TargetPath>
+      </TargetPath>
+      <PublishState>Include</PublishState>
+      <IncludeHash>True</IncludeHash>
+      <FileType>Assembly</FileType>
+    </PublishFile>
+    <PublishFile Include="Microsoft.ReportViewer.WinForms">
+      <Visible>False</Visible>
+      <Group>
+      </Group>
+      <TargetPath>
+      </TargetPath>
+      <PublishState>Include</PublishState>
+      <IncludeHash>True</IncludeHash>
+      <FileType>Assembly</FileType>
+    </PublishFile>
+    <PublishFile Include="Microsoft.VisualStudio.Designer.Interfaces">
+      <Visible>False</Visible>
+      <Group>
+      </Group>
+      <TargetPath>
+      </TargetPath>
+      <PublishState>Include</PublishState>
+      <IncludeHash>True</IncludeHash>
+      <FileType>Assembly</FileType>
+    </PublishFile>
+    <PublishFile Include="Microsoft.VisualStudio.OLE.Interop">
+      <Visible>False</Visible>
+      <Group>
+      </Group>
+      <TargetPath>
+      </TargetPath>
+      <PublishState>Include</PublishState>
+      <IncludeHash>True</IncludeHash>
+      <FileType>Assembly</FileType>
+    </PublishFile>
+    <PublishFile Include="Microsoft.VisualStudio.ProjectAggregator">
+      <Visible>False</Visible>
+      <Group>
+      </Group>
+      <TargetPath>
+      </TargetPath>
+      <PublishState>Include</PublishState>
+      <IncludeHash>True</IncludeHash>
+      <FileType>Assembly</FileType>
+    </PublishFile>
+    <PublishFile Include="Microsoft.VisualStudio.Shell">
+      <Visible>False</Visible>
+      <Group>
+      </Group>
+      <TargetPath>
+      </TargetPath>
+      <PublishState>Include</PublishState>
+      <IncludeHash>True</IncludeHash>
+      <FileType>Assembly</FileType>
+    </PublishFile>
+    <PublishFile Include="Microsoft.VisualStudio.Shell.Interop">
+      <Visible>False</Visible>
+      <Group>
+      </Group>
+      <TargetPath>
+      </TargetPath>
+      <PublishState>Include</PublishState>
+      <IncludeHash>True</IncludeHash>
+      <FileType>Assembly</FileType>
+    </PublishFile>
+    <PublishFile Include="Microsoft.VisualStudio.Shell.Interop.8.0">
+      <Visible>False</Visible>
+      <Group>
+      </Group>
+      <TargetPath>
+      </TargetPath>
+      <PublishState>Include</PublishState>
+      <IncludeHash>True</IncludeHash>
+      <FileType>Assembly</FileType>
+    </PublishFile>
+    <PublishFile Include="Microsoft.VisualStudio.TemplateWizardInterface">
+      <Visible>False</Visible>
+      <Group>
+      </Group>
+      <TargetPath>
+      </TargetPath>
+      <PublishState>Include</PublishState>
+      <IncludeHash>True</IncludeHash>
+      <FileType>Assembly</FileType>
+    </PublishFile>
+    <PublishFile Include="Microsoft.VisualStudio.TextManager.Interop">
+      <Visible>False</Visible>
+      <Group>
+      </Group>
+      <TargetPath>
+      </TargetPath>
+      <PublishState>Include</PublishState>
+      <IncludeHash>True</IncludeHash>
+      <FileType>Assembly</FileType>
+    </PublishFile>
+    <PublishFile Include="Microsoft.VisualStudio.TextManager.Interop.8.0">
+      <Visible>False</Visible>
+      <Group>
+      </Group>
+      <TargetPath>
+      </TargetPath>
+      <PublishState>Include</PublishState>
+      <IncludeHash>True</IncludeHash>
+      <FileType>Assembly</FileType>
+    </PublishFile>
+    <PublishFile Include="Microsoft.VisualStudio.VSHelp">
+      <Visible>False</Visible>
+      <Group>
+      </Group>
+      <TargetPath>
+      </TargetPath>
+      <PublishState>Include</PublishState>
+      <IncludeHash>True</IncludeHash>
+      <FileType>Assembly</FileType>
+    </PublishFile>
+    <PublishFile Include="ShockwaveFlashObjects">
+      <Visible>False</Visible>
+      <Group>
+      </Group>
+      <TargetPath>
+      </TargetPath>
+      <PublishState>Include</PublishState>
+      <IncludeHash>True</IncludeHash>
+      <FileType>Assembly</FileType>
+    </PublishFile>
+    <PublishFile Include="stdole">
+      <Visible>False</Visible>
+      <Group>
+      </Group>
+      <TargetPath>
+      </TargetPath>
+      <PublishState>Exclude</PublishState>
+      <IncludeHash>True</IncludeHash>
+      <FileType>Assembly</FileType>
+    </PublishFile>
+    <PublishFile Include="VSLangProj">
+      <Visible>False</Visible>
+      <Group>
+      </Group>
+      <TargetPath>
+      </TargetPath>
+      <PublishState>Include</PublishState>
+      <IncludeHash>True</IncludeHash>
+      <FileType>Assembly</FileType>
+    </PublishFile>
+    <PublishFile Include="VsWebSite.Interop">
+      <Visible>False</Visible>
+      <Group>
+      </Group>
+      <TargetPath>
+      </TargetPath>
+      <PublishState>Include</PublishState>
+      <IncludeHash>True</IncludeHash>
+      <FileType>Assembly</FileType>
+    </PublishFile>
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Connected Services\" />
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
